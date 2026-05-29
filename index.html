@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FiveM Player Viewer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="topbar">
+
+            <h1>FiveM Player Viewer</h1>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="serverInput"
+                    placeholder="Código del servidor"
+                >
+
+                <button id="searchBtn">
+                    Buscar
+                </button>
+            </div>
+
+        </div>
+
+        <div id="loading" class="hidden">
+            Cargando servidor...
+        </div>
+
+        <div id="error" class="hidden"></div>
+
+        <div id="serverInfo" class="hidden">
+
+            <div class="server-card">
+
+                <h2 id="hostname"></h2>
+
+                <div class="stats">
+                    <div>
+                        Players:
+                        <span id="playersCount"></span>
+                    </div>
+
+                    <div>
+                        Tipo:
+                        <span id="gametype"></span>
+                    </div>
+
+                    <div>
+                        Mapa:
+                        <span id="mapname"></span>
+                    </div>
+                </div>
+
+            </div>
+
+            <input
+                type="text"
+                id="playerSearch"
+                placeholder="Buscar jugador..."
+            >
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Ping</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="playersTable"></tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
